@@ -1,7 +1,7 @@
 # Binance API Configuration
 # Get your API keys from: https://www.binance.com/en/my/settings/api-management
-BINANCE_API_KEY=your_binance_api_key_here
-BINANCE_SECRET_KEY=your_binance_secret_key_here
+BINANCE_API_KEY=MylTFqkntsGVHI8FQLISIKxytpwkQ3GFtwjzazx5FgM1HzdHDg1LzVZOxVQyl4T6
+BINANCE_SECRET_KEY=VHsF5ZobLgaM0vxTBQi2iqTTrcvPJuWIBtlLXguGhVb5WPXHcSW2t1M8wxh1J39y
 
 # Note: For this bot, you only need READ permissions
 # Do not enable trading permissions unless you want to implement actual trading 
